@@ -1,0 +1,7 @@
+Firstname: Edmond
+Middlename: Nakila
+Lastname: Napil
+Gender: Male
+Age: 20
+Birthday: 11-27-2004
+Contacts: Napile890@gmail.com
