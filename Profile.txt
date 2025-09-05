@@ -5,3 +5,9 @@ Gender: Male
 Age: 20
 Birthday: 11-27-2004
 Contacts: Napile890@gmail.com
+Place of Birth: Hawilian Esperanza Agusan Del Sur
+Religion: Center of Praise Church
+Father's Name: Deceased
+Occupation: N/A
+Mother's Name: Edna Napil
+Occupation: Housewife
